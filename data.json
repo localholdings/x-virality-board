@@ -1,8 +1,8 @@
 {
-  "title": "Daily X narrative digest - 2026-12-23",
-  "date": "2026-12-23",
+  "title": "Daily X narrative digest - 2026-12-24",
+  "date": "2026-12-24",
   "timezone": "America/New_York",
-  "updated": "2026-12-23T11:01:44-05:00",
+  "updated": "2026-12-24T11:00:03-05:00",
   "brand_title": "Jabbar's X Virality Score",
   "brand_handle": "@Jabbar_Now",
   "hits": [],
@@ -78,18 +78,18 @@
       "hook": "STAR (10k+), flat at 979.6k: 'The financial status of a person depending on monthly income: Poor: under $1,500...' Ranked income-tier list; 1,274 bookmarks."
     },
     {
+      "name": "StripMallGuy",
+      "handle": "@realEstateTrent",
+      "views": 949802,
+      "url": "https://x.com/realEstateTrent/status/2134835595788611870",
+      "hook": "STAR (10k+), 896.7k (1,286 likes, 231 bookmarks, 252 replies): NYC $1M household income cost-of-living breakdown - taxes, private school, and rent/mortgage leave zero savings."
+    },
+    {
       "name": "Ann Bauer",
       "handle": "@annbauerwriter",
       "views": 949226,
       "url": "https://x.com/annbauerwriter/status/2126105342480433548",
       "hook": "STAR (10k+), flat at 949.2k: frugal-vs-flashy-peers confession ('89-cent pasta... my peers were vacationing in Prague') at 946.5k. Lifestyle-on-credit debate."
-    },
-    {
-      "name": "StripMallGuy",
-      "handle": "@realEstateTrent",
-      "views": 948125,
-      "url": "https://x.com/realEstateTrent/status/2134835595788611870",
-      "hook": "STAR (10k+), 896.7k (1,286 likes, 231 bookmarks, 252 replies): NYC $1M household income cost-of-living breakdown - taxes, private school, and rent/mortgage leave zero savings."
     },
     {
       "name": "Grant Cardone",
@@ -122,6 +122,13 @@
     {
       "name": "The Kobeissi Letter",
       "handle": "@KobeissiLetter",
+      "views": 442147,
+      "url": "https://x.com/KobeissiLetter/status/2135730539675996460",
+      "hook": "STAR (10k+), 281.1k (2,756 likes, 181 bookmarks): US Nov PCE inflation came in at 3.8% (2nd-highest since Apr 2023) and Core PCE rose to 3.4% vs 3.3% expected, keeping rate pressure on housing."
+    },
+    {
+      "name": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
       "views": 433841,
       "url": "https://x.com/KobeissiLetter/status/2132239337399951454",
       "hook": "STAR (10k+), flat at 433.4k: 'BREAKING: ...the top 1% of US households are now worth over $60 trillion, which is 14 TIMES what the bottom 50% hold.' Wealth-gap stat; 733 bookmarks."
@@ -143,7 +150,7 @@
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 406940,
+      "views": 407183,
       "url": "https://x.com/REIMakayla/status/2134647619892957304",
       "hook": "STAR (10k+), flat at 406.4k: Paid-off house equity vs. cash liquidity teardown."
     },
@@ -160,6 +167,13 @@
       "views": 383390,
       "url": "https://x.com/shaguncrypto/status/2121586959286194529",
       "hook": "STAR (10k+), flat at 383.4k: the original 'choose ONE' $500K fork. Flat while copies keep running."
+    },
+    {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 380238,
+      "url": "https://x.com/unusual_whales/status/2135716299917389955",
+      "hook": "STAR (10k+), 195.0k (1,462 likes, 255 bookmarks): WSJ report that real estate investors are buying carwashes to offset capital gains after restored 100% bonus depreciation; carwash property sales up 30%+."
     },
     {
       "name": "Taegun Lee",
@@ -218,18 +232,25 @@
       "hook": "STAR (10k+), flat at 294.7k: 'India has a law that can make children lose property gifted by their parents if they refuse to care for them.' Family property / inheritance angle; 6,697 likes."
     },
     {
-      "name": "The Kobeissi Letter",
-      "handle": "@KobeissiLetter",
-      "views": 286959,
-      "url": "https://x.com/KobeissiLetter/status/2134747885094793331",
-      "hook": "STAR (10k+), up to 272.7k (+29.7k): US existing home sales dropped -6.2% MoM in November to 3.49M annualized (3rd-lowest on record, -14.7% YoY). 2,184 likes, 289 bookmarks."
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 290653,
+      "url": "https://x.com/unusual_whales/status/2136093787591942597",
+      "hook": "STAR (10k+), 290.7k (1,309 likes, 131 bookmarks): Kevin O'Leary says a $140K household should expect a 1,500-sq-ft 2-bed home, calling sub-4% mortgages an anomaly and 7%-8% rates normal."
     },
     {
       "name": "The Kobeissi Letter",
       "handle": "@KobeissiLetter",
-      "views": 281080,
-      "url": "https://x.com/KobeissiLetter/status/2135730539675996460",
-      "hook": "STAR (10k+), 281.1k (2,756 likes, 181 bookmarks): US Nov PCE inflation came in at 3.8% (2nd-highest since Apr 2023) and Core PCE rose to 3.4% vs 3.3% expected, keeping rate pressure on housing."
+      "views": 289334,
+      "url": "https://x.com/KobeissiLetter/status/2134747885094793331",
+      "hook": "STAR (10k+), up to 272.7k (+29.7k): US existing home sales dropped -6.2% MoM in November to 3.49M annualized (3rd-lowest on record, -14.7% YoY). 2,184 likes, 289 bookmarks."
+    },
+    {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 276457,
+      "url": "https://x.com/unusual_whales/status/2135011657331945524",
+      "hook": "STAR (10k+), up to 234.3k (+106.7k): With mortgage rates above 7%, there were 73% more sellers than buyers in November, the widest gap on record (Redfin via Bloomberg). 1,044 likes."
     },
     {
       "name": "unusual_whales",
@@ -253,18 +274,18 @@
       "hook": "STAR (10k+), flat at 259.8k: 'The US mortgage market is \"frozen,\"' per the MBA's economist. One-line quote news-jack; 112 bookmarks."
     },
     {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 251665,
+      "url": "https://x.com/unusual_whales/status/2135731399336595793",
+      "hook": "STAR (10k+), 120.7k (984 likes, 64 bookmarks): Redfin records back to 2013 show US home sellers outnumber buyers by 72.6% (~651,000 gap), with buyers at a record low of ~897,000 vs 1.55M sellers."
+    },
+    {
       "name": "Grant Cardone",
       "handle": "@GrantCardone",
       "views": 247065,
       "url": "https://x.com/GrantCardone/status/2120655770085708133",
       "hook": "STAR (10k+), flat at 247.1k: 'What's changed about the company?' One-line question, 868 replies. Replies carry it."
-    },
-    {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 241064,
-      "url": "https://x.com/unusual_whales/status/2135011657331945524",
-      "hook": "STAR (10k+), up to 234.3k (+106.7k): With mortgage rates above 7%, there were 73% more sellers than buyers in November, the widest gap on record (Redfin via Bloomberg). 1,044 likes."
     },
     {
       "name": "zerohedge",
@@ -311,23 +332,30 @@
     {
       "name": "unusual_whales",
       "handle": "@unusual_whales",
+      "views": 216541,
+      "url": "https://x.com/unusual_whales/status/2134710673917555176",
+      "hook": "STAR (10k+), new at 204.4k: US pending home sales fell to a third straight monthly record low in NAR data back to 2001 as mortgage rates hover near 7%. 2,132 likes."
+    },
+    {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
       "views": 215409,
       "url": "https://x.com/unusual_whales/status/2131841769847316911",
       "hook": "STAR (10k+), flat at 215.4k: 'It now takes far longer to climb the wealth ladder, per FT... about 33 years of savings from wages... in the US.' Wealth-vs-wages stat; 199 bookmarks."
     },
     {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 215390,
-      "url": "https://x.com/unusual_whales/status/2134710673917555176",
-      "hook": "STAR (10k+), new at 204.4k: US pending home sales fell to a third straight monthly record low in NAR data back to 2001 as mortgage rates hover near 7%. 2,132 likes."
-    },
-    {
       "name": "The Kobeissi Letter",
       "handle": "@KobeissiLetter",
-      "views": 211037,
+      "views": 212185,
       "url": "https://x.com/KobeissiLetter/status/2134666634950287679",
       "hook": "STAR (10k+), surged +124.1k to 201.0k: Weekly macro calendar highlighting Wednesday's Nov New Home Sales print (1,429 likes, 209 bookmarks)."
+    },
+    {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 207168,
+      "url": "https://x.com/unusual_whales/status/2134786171633033299",
+      "hook": "STAR (10k+), up to 202.3k (+54.4k): 52 cents of every dollar in US wage gains since 2022 went to debt payments (72% in lowest-income neighborhoods), per The Century Foundation. 1,355 likes."
     },
     {
       "name": "unusual_whales",
@@ -335,13 +363,6 @@
       "views": 207055,
       "url": "https://x.com/unusual_whales/status/2132128660857708603",
       "hook": "STAR (10k+), flat at 207.1k: 'Wealth now matters more than income for happiness, per FT.' Wealth-over-income theme keeps climbing."
-    },
-    {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 205690,
-      "url": "https://x.com/unusual_whales/status/2134786171633033299",
-      "hook": "STAR (10k+), up to 202.3k (+54.4k): 52 cents of every dollar in US wage gains since 2022 went to debt payments (72% in lowest-income neighborhoods), per The Century Foundation. 1,355 likes."
     },
     {
       "name": "NoLimit",
@@ -367,16 +388,9 @@
     {
       "name": "unusual_whales",
       "handle": "@unusual_whales",
-      "views": 195241,
+      "views": 197227,
       "url": "https://x.com/unusual_whales/status/2134991524668547564",
       "hook": "STAR (10k+), up to 188.8k (+63.4k): Nov existing home sales missed at 3.49M vs 3.65M expected; 2026 on track for worst year for home sales since 1995 (Yahoo Finance). 1,106 likes."
-    },
-    {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 195013,
-      "url": "https://x.com/unusual_whales/status/2135716299917389955",
-      "hook": "STAR (10k+), 195.0k (1,462 likes, 255 bookmarks): WSJ report that real estate investors are buying carwashes to offset capital gains after restored 100% bonus depreciation; carwash property sales up 30%+."
     },
     {
       "name": "unusual_whales",
@@ -407,6 +421,20 @@
       "hook": "STAR (10k+), flat at 184.7k: '*WALLER: CUTTING RATES WON'T IMPROVE HOUSING AFFORDABILITY' headline news-jack."
     },
     {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 177858,
+      "url": "https://x.com/unusual_whales/status/2134996557284220945",
+      "hook": "STAR (10k+), up to 171.8k (+56.1k): Manhattan median rent hit $5,295/mo (+6% YoY) and Brooklyn hit $4,315 (+8% YoY) in November, per NYC Comptroller Mark Levine."
+    },
+    {
+      "name": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "views": 176469,
+      "url": "https://x.com/KobeissiLetter/status/2133936825379020867",
+      "hook": "STAR (10k+), up to 163.7k (+70.8k): 'BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020.' Raw macro housing print; 567 likes, 56 bookmarks."
+    },
+    {
       "name": "World of Statistics",
       "handle": "@stats_feed",
       "views": 176411,
@@ -421,23 +449,9 @@
       "hook": "STAR (10k+), flat at 176.1k: 'Home Depot quoted my friend $21,400 for white shaker cabinets & quartz counters...' Contractor-markup story; 1,686 bookmarks (more bookmarks than likes)."
     },
     {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 176112,
-      "url": "https://x.com/unusual_whales/status/2134996557284220945",
-      "hook": "STAR (10k+), up to 171.8k (+56.1k): Manhattan median rent hit $5,295/mo (+6% YoY) and Brooklyn hit $4,315 (+8% YoY) in November, per NYC Comptroller Mark Levine."
-    },
-    {
       "name": "The Kobeissi Letter",
       "handle": "@KobeissiLetter",
-      "views": 174036,
-      "url": "https://x.com/KobeissiLetter/status/2133936825379020867",
-      "hook": "STAR (10k+), up to 163.7k (+70.8k): 'BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020.' Raw macro housing print; 567 likes, 56 bookmarks."
-    },
-    {
-      "name": "The Kobeissi Letter",
-      "handle": "@KobeissiLetter",
-      "views": 172159,
+      "views": 175320,
       "url": "https://x.com/KobeissiLetter/status/2134093053988155542",
       "hook": "STAR (10k+), up to 166.1k (+23.1k): 'US homebuilder sentiment is approaching crisis levels: NAHB Housing Market Index fell to 24, lowest since Dec 2011; 42% of builders cut prices (7% avg discount).'"
     },
@@ -451,9 +465,23 @@
     {
       "name": "unusual_whales",
       "handle": "@unusual_whales",
-      "views": 166584,
+      "views": 170342,
+      "url": "https://x.com/unusual_whales/status/2135850685472145599",
+      "hook": "STAR (10k+), 170.3k (1,147 likes, 85 bookmarks): BIS/BMO data shows Canadian home prices down ~30% from early-2022 peak after inflation (19% nominal, C$662,124 vs. C$816,720)."
+    },
+    {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 168455,
       "url": "https://x.com/unusual_whales/status/2135026756302283121",
       "hook": "STAR (10k+), up to 161.8k (+74.5k): Two minimum-wage earners sharing the median rental need 68 hrs/wk each in NYC and 96 hrs/wk each in Philadelphia (Realtor.com via NY Post)."
+    },
+    {
+      "name": "unusual_whales",
+      "handle": "@unusual_whales",
+      "views": 168422,
+      "url": "https://x.com/unusual_whales/status/2135419342955438249",
+      "hook": "STAR (10k+), 159.9k (517 likes, 30 bookmarks): Cotality data shows nearly 1 in 10 Australians who bought a home in the last 2 years and sold last quarter took a loss, with values down 8%+ from April peak."
     },
     {
       "name": "unusual_whales",
@@ -477,18 +505,25 @@
       "hook": "STAR (10k+), flat at 162.7k: About 1 in 10 Toronto mortgages renewing in 2027 will have under 20% equity and debt payments above insured limits, per Bank of Canada. 952 likes, 96 bookmarks."
     },
     {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 159937,
-      "url": "https://x.com/unusual_whales/status/2135419342955438249",
-      "hook": "STAR (10k+), 159.9k (517 likes, 30 bookmarks): Cotality data shows nearly 1 in 10 Australians who bought a home in the last 2 years and sold last quarter took a loss, with values down 8%+ from April peak."
-    },
-    {
       "name": "zerohedge",
       "handle": "@zerohedge",
       "views": 148227,
       "url": "https://x.com/zerohedge/status/2132524885549232288",
       "hook": "STAR (10k+), flat at 148.2k: 'Worse Than The Housing Bust: House Flippers Are Getting Crushed' Headline + link."
+    },
+    {
+      "name": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "views": 140754,
+      "url": "https://x.com/KobeissiLetter/status/2135739059972502003",
+      "hook": "STAR (10k+), 96.9k (478 likes, 24 bookmarks): Dec Consumer Confidence Index dropped 10.2 points to 92.2, the largest monthly decline since Aug 2023 and 2nd-largest since the 2020 pandemic."
+    },
+    {
+      "name": "zerohedge",
+      "handle": "@zerohedge",
+      "views": 138168,
+      "url": "https://x.com/zerohedge/status/2135732618842845687",
+      "hook": "STAR (10k+), 138.2k (508 likes, 127 bookmarks): Core PCE rose to 3.4% YoY (3.41% unrounded) vs. 3.3% expected, highest since Nov 2023 and 4th straight monthly increase."
     },
     {
       "name": "Ben Kelly",
@@ -514,7 +549,7 @@
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 134260,
+      "views": 134763,
       "url": "https://x.com/REIMakayla/status/2134027172620960012",
       "hook": "STAR (10k+), 121.5k: Rehab material-cost teardown ('Home Depot and Lowe's slap fake private brand names on $4.29/sq ft flooring vs $1.15/sq ft direct from Georgia'). Massive save ratio: 1087 bookmarks vs 390 likes."
     },
@@ -561,11 +596,11 @@
       "hook": "STAR (10k+), flat at 121.6k: pay-off-vs-S&P Grok ask jumped 15.6k to 121.4k (+105.8k) in a day."
     },
     {
-      "name": "unusual_whales",
-      "handle": "@unusual_whales",
-      "views": 120705,
-      "url": "https://x.com/unusual_whales/status/2135731399336595793",
-      "hook": "STAR (10k+), 120.7k (984 likes, 64 bookmarks): Redfin records back to 2013 show US home sellers outnumber buyers by 72.6% (~651,000 gap), with buyers at a record low of ~897,000 vs 1.55M sellers."
+      "name": "Wall Street Apes",
+      "handle": "@WallStreetApes",
+      "views": 120300,
+      "url": "https://x.com/WallStreetApes/status/2135863982674313627",
+      "hook": "STAR (10k+), 120.3k (1,278 likes, 114 bookmarks): NYC Mayor Zohran Mamdani housing plan proposes a 9-year process to legalize basement apartments while small landlords push back."
     },
     {
       "name": "Harri Konola",
@@ -624,6 +659,13 @@
       "hook": "STAR (10k+), flat at 107.3k: 'What Americans in their 30s owe money for... Mortgages: 69.1%...' Ranked debt list."
     },
     {
+      "name": "Grant Cardone",
+      "handle": "@GrantCardone",
+      "views": 104681,
+      "url": "https://x.com/GrantCardone/status/2133941756118880277",
+      "hook": "STAR (10k+), up to 99.3k (+86.9k): Compares 2008-2011 single-family starts drop (428k) with 2026 housing starts pullback and low builder confidence. 102 likes, 31 replies."
+    },
+    {
       "name": "Chris Pulver",
       "handle": "@ChrisPulver_",
       "views": 104349,
@@ -631,16 +673,16 @@
       "hook": "STAR (10k+), flat at 104.3k: ChrisPulver_'s word-for-word 'choose ONE' copy. After a 4.3x day it has stalled (+0.8k)."
     },
     {
-      "name": "Grant Cardone",
-      "handle": "@GrantCardone",
-      "views": 103989,
-      "url": "https://x.com/GrantCardone/status/2133941756118880277",
-      "hook": "STAR (10k+), up to 99.3k (+86.9k): Compares 2008-2011 single-family starts drop (428k) with 2026 housing starts pullback and low builder confidence. 102 likes, 31 replies."
+      "name": "zerohedge",
+      "handle": "@zerohedge",
+      "views": 100820,
+      "url": "https://x.com/zerohedge/status/2135478033289019793",
+      "hook": "STAR (10k+), 100.8k (168 likes, 54 bookmarks): Piper Sandler outlines a macro path back to sub-6% mortgage rates."
     },
     {
       "name": "zerohedge",
       "handle": "@zerohedge",
-      "views": 98066,
+      "views": 99394,
       "url": "https://x.com/zerohedge/status/2134066219766464709",
       "hook": "STAR (10k+), 84.5k: 'Homes For 7.45 Million People, Population Up Just 1.62 Million: So Much For The Housing Shortage.' Contrarian supply headline; 361 likes, 41 bookmarks."
     },
@@ -652,13 +694,6 @@
       "hook": "STAR (10k+), flat at 97.4k: 'The 4 year cycle is ………….' One-line open question; 350 replies on 835 likes."
     },
     {
-      "name": "The Kobeissi Letter",
-      "handle": "@KobeissiLetter",
-      "views": 96851,
-      "url": "https://x.com/KobeissiLetter/status/2135739059972502003",
-      "hook": "STAR (10k+), 96.9k (478 likes, 24 bookmarks): Dec Consumer Confidence Index dropped 10.2 points to 92.2, the largest monthly decline since Aug 2023 and 2nd-largest since the 2020 pandemic."
-    },
-    {
       "name": "Grant Cardone",
       "handle": "@GrantCardone",
       "views": 95829,
@@ -666,18 +701,18 @@
       "hook": "STAR (10k+), flat at 95.8k: political confession. Off-brand; don't copy."
     },
     {
+      "name": "Peter Schiff",
+      "handle": "@PeterSchiff",
+      "views": 92677,
+      "url": "https://x.com/PeterSchiff/status/2134290877661290532",
+      "hook": "STAR (10k+), up to 83.2k (+48.9k): Pending Home Sales Index fell 0.6% in Nov and 18.8% YoY to 62.7, lowest since 2001. Fast-moving macro headline."
+    },
+    {
       "name": "zerohedge",
       "handle": "@zerohedge",
       "views": 92290,
       "url": "https://x.com/zerohedge/status/2133578679565332689",
       "hook": "STAR (10k+), flat at 92.3k: Pending home sales -0.6% MoM, -16.4% YoY. Raw data print."
-    },
-    {
-      "name": "Peter Schiff",
-      "handle": "@PeterSchiff",
-      "views": 92225,
-      "url": "https://x.com/PeterSchiff/status/2134290877661290532",
-      "hook": "STAR (10k+), up to 83.2k (+48.9k): Pending Home Sales Index fell 0.6% in Nov and 18.8% YoY to 62.7, lowest since 2001. Fast-moving macro headline."
     },
     {
       "name": "GrantCardone",
@@ -692,6 +727,13 @@
       "views": 89641,
       "url": "https://x.com/stats_feed/status/2133652954012090498",
       "hook": "STAR (10k+), up to 89.6k (+7.9k): UK housing figures: average monthly private rent £1,415 (+3.6% YoY) vs average house price £273,000 (+1.1% YoY). Rents rising over 3x faster than home prices."
+    },
+    {
+      "name": "Peter Schiff",
+      "handle": "@PeterSchiff",
+      "views": 88877,
+      "url": "https://x.com/PeterSchiff/status/2134542518003937608",
+      "hook": "STAR (10k+), new at 78.3k: 'Jobs Vanish. Home Prices Drop 30%. Then Washington Makes It Worse.' Short 3-sentence doom headline hook; 293 likes."
     },
     {
       "name": "REDevguy1",
@@ -710,9 +752,16 @@
     {
       "name": "StripMallGuy",
       "handle": "@realEstateTrent",
-      "views": 86894,
+      "views": 87131,
       "url": "https://x.com/realEstateTrent/status/2135008528125345861",
       "hook": "STAR (10k+), 83.3k (219 likes, 68 bookmarks): Follow-up on Manhattan $2M earners living paycheck to paycheck with $20k/mo housing costs."
+    },
+    {
+      "name": "zerohedge",
+      "handle": "@zerohedge",
+      "views": 87127,
+      "url": "https://x.com/zerohedge/status/2135755350229881322",
+      "hook": "STAR (10k+), 87.1k (590 likes, 33 bookmarks): Nov US new home sales collapsed as homebuyers stay on the sidelines."
     },
     {
       "name": "0.3 BTC",
@@ -727,13 +776,6 @@
       "views": 84707,
       "url": "https://x.com/wealthmoose/status/2131956498129363376",
       "hook": "STAR (10k+), flat at 84.7k: '\"My daughter wants me to sell my house so she can have her inheritance early.\"' Paid-off house and inheritance story nearly doubled."
-    },
-    {
-      "name": "Peter Schiff",
-      "handle": "@PeterSchiff",
-      "views": 84348,
-      "url": "https://x.com/PeterSchiff/status/2134542518003937608",
-      "hook": "STAR (10k+), new at 78.3k: 'Jobs Vanish. Home Prices Drop 30%. Then Washington Makes It Worse.' Short 3-sentence doom headline hook; 293 likes."
     },
     {
       "name": "Nick Gerli",
@@ -799,6 +841,13 @@
       "hook": "STAR (10k+), flat at 74.1k: 'NOBODY IS TELLING YOU THE REAL STORY OF THE UK HOUSING MARKET.' Second crash thread keeps climbing."
     },
     {
+      "name": "Peter Schiff",
+      "handle": "@PeterSchiff",
+      "views": 72786,
+      "url": "https://x.com/PeterSchiff/status/2135849725723087316",
+      "hook": "STAR (10k+), 72.8k (1,010 likes, 52 bookmarks): Nov new home sales sank to 562K (50-month low), down 25.8% YoY - biggest drop since July 2022."
+    },
+    {
       "name": "greb",
       "handle": "@grebby",
       "views": 72651,
@@ -827,6 +876,13 @@
       "hook": "STAR (10k+), flat at 71.7k: 'I'm 60, retired from Berkshire Hathaway, $330,000/month… 4 stocks <$50' persona bait. Only 44 likes but 95 bookmarks. Low-trust claim format. Do not copy it (it implies returns)."
     },
     {
+      "name": "Makayla | Real Estate Investor",
+      "handle": "@REIMakayla",
+      "views": 69915,
+      "url": "https://x.com/REIMakayla/status/2135850037175529833",
+      "hook": "STAR (10k+), 69.9k (292 likes, 679 bookmarks - 2.3x likes): Direct roof rehab breakdown ($3,400 shingles + $2,350 sub-crew vs. $19,400 retail quote, $6,350 direct)."
+    },
+    {
       "name": "Aakash Gupta",
       "handle": "@aakashgupta",
       "views": 69558,
@@ -848,6 +904,13 @@
       "hook": "STAR (10k+), flat at 68.6k: 'Manhattan Rents Soar' politics-of-rent headline."
     },
     {
+      "name": "Nick Gerli",
+      "handle": "@nickgerli1",
+      "views": 64920,
+      "url": "https://x.com/nickgerli1/status/2135127594840322262",
+      "hook": "STAR (10k+), 47.3k (544 likes, 128 bookmarks, 134 replies): Florida's 2026 population growth fell to 78,530 (0.33%), an 80-year low since 1946, as housing affordability cut net domestic migration 80% from 2022 to 2026."
+    },
+    {
       "name": "Grant Cardone",
       "handle": "@GrantCardone",
       "views": 64472,
@@ -862,13 +925,6 @@
       "hook": "STAR (10k+), flat at 63.7k: 'NEVER pay cash or write a check for a $35,000 home remodel.' How-to; 103 bookmarks on 45 likes."
     },
     {
-      "name": "Nick Gerli",
-      "handle": "@nickgerli1",
-      "views": 63077,
-      "url": "https://x.com/nickgerli1/status/2135127594840322262",
-      "hook": "STAR (10k+), 47.3k (544 likes, 128 bookmarks, 134 replies): Florida's 2026 population growth fell to 78,530 (0.33%), an 80-year low since 1946, as housing affordability cut net domestic migration 80% from 2022 to 2026."
-    },
-    {
       "name": "Colin Ushkowitz",
       "handle": "@colinushkowitz",
       "views": 61876,
@@ -878,7 +934,7 @@
     {
       "name": "Nick Gerli",
       "handle": "@nickgerli1",
-      "views": 59545,
+      "views": 60469,
       "url": "https://x.com/nickgerli1/status/2133964947600052569",
       "hook": "STAR (10k+), 48.9k: Long-term housing demand thread on California births dropping 32% over 18 years; 638 likes, 162 bookmarks."
     },
@@ -899,7 +955,7 @@
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 53193,
+      "views": 53358,
       "url": "https://x.com/REIMakayla/status/2134000244853801080",
       "hook": "STAR (10k+), flat at 53.0k: Appraisal-prep breakdown ('3 sheets of paper on your kitchen counter' citing 12 CFR 1026.42(c)(3)). High save ratio: 339 bookmarks vs 115 likes."
     },
@@ -939,6 +995,13 @@
       "hook": "STAR (10k+), flat at 49.0k: 'Your stock is cheap, and your name is on the door.' Buffett buying a stake in $SKT (Tanger). Biggest climber on the board today; Buffett/owner-mindset takes keep pulling reach."
     },
     {
+      "name": "Nick Gerli",
+      "handle": "@nickgerli1",
+      "views": 48238,
+      "url": "https://x.com/nickgerli1/status/2135829459093655587",
+      "hook": "STAR (10k+), 48.2k (587 likes, 135 bookmarks): US homebuilders sit on 10.1 months of new home supply, highest since 2008-09 outside a brief 2022 spike."
+    },
+    {
       "name": "Grant Cardone",
       "handle": "@GrantCardone",
       "views": 47576,
@@ -972,6 +1035,13 @@
       "views": 42745,
       "url": "https://x.com/GrantCardone/status/2123432639537480061",
       "hook": "STAR (10k+), flat at 42.7k: 'Looks like JPM kept all the shares of ANT for their clients.' Biggest mover today; the Anthropic IPO thread keeps paying."
+    },
+    {
+      "name": "CultFinance",
+      "handle": "@CultFinance_",
+      "views": 42564,
+      "url": "https://x.com/CultFinance_/status/2135298043960250424",
+      "hook": "STAR (10k+), 36.9k (92 likes, 32 bookmarks): Peter Schiff warns US housing faces a 2008-scale or bigger crash after the Fed raised rates to 4%-4.25% on Dec 9."
     },
     {
       "name": "Grant Cardone",
@@ -1058,18 +1128,18 @@
       "hook": "STAR (10k+), flat at 38.4k: 'THE US GOVERNMENT JUST PUBLISHED THE EXACT PROOF THAT THE HOUSING GLUT IS ALREADY HERE' line-by-line official-data list."
     },
     {
+      "name": "QE Infinity",
+      "handle": "@StealthQE4",
+      "views": 38126,
+      "url": "https://x.com/StealthQE4/status/2133950817669616003",
+      "hook": "STAR (10k+), flat at 37.7k: 'The housing market needs to come to terms with the fact that 7% mortgage rates are the new normal. That means prices have to come down.' 503 likes, 113 replies."
+    },
+    {
       "name": "Grant Cardone",
       "handle": "@GrantCardone",
       "views": 37908,
       "url": "https://x.com/GrantCardone/status/2119942155401629745",
       "hook": "STAR (10k+), flat at 37.9k: 'Returning $230M to investors, closing $500M more in Florida, best buying opportunity since 2012.' Proof number + timing claim."
-    },
-    {
-      "name": "QE Infinity",
-      "handle": "@StealthQE4",
-      "views": 37811,
-      "url": "https://x.com/StealthQE4/status/2133950817669616003",
-      "hook": "STAR (10k+), flat at 37.7k: 'The housing market needs to come to terms with the fact that 7% mortgage rates are the new normal. That means prices have to come down.' 503 likes, 113 replies."
     },
     {
       "name": "Lionel Rudaz",
@@ -1079,6 +1149,13 @@
       "hook": "STAR (10k+), flat at 37.8k: 'Property prices in Switzerland are going down. It's not reflected yet in housing price numbers.' Asking prices lag; insider-view hook. 392 likes."
     },
     {
+      "name": "StripMallGuy",
+      "handle": "@realEstateTrent",
+      "views": 37731,
+      "url": "https://x.com/realEstateTrent/status/2135122448752230504",
+      "hook": "STAR (10k+), 29.9k (192 likes, 23 replies): Long-term legacy hold observation - many top US strip malls are owned by immigrant families who bought decades ago and never sell."
+    },
+    {
       "name": "Kalshi Finance",
       "handle": "@Kalshi_Finance",
       "views": 37653,
@@ -1086,11 +1163,18 @@
       "hook": "STAR (10k+), flat at 37.7k: 'A San Francisco family faces a nearly 90% rent hike in the AI boom, from $4,250 to $8,000.' One-line rent shock headline."
     },
     {
-      "name": "CultFinance",
-      "handle": "@CultFinance_",
-      "views": 36861,
-      "url": "https://x.com/CultFinance_/status/2135298043960250424",
-      "hook": "STAR (10k+), 36.9k (92 likes, 32 bookmarks): Peter Schiff warns US housing faces a 2008-scale or bigger crash after the Fed raised rates to 4%-4.25% on Dec 9."
+      "name": "Peter Schiff",
+      "handle": "@PeterSchiff",
+      "views": 36854,
+      "url": "https://x.com/PeterSchiff/status/2136033125616554427",
+      "hook": "STAR (10k+), 36.9k (349 likes, 41 bookmarks): Video commentary arguing the US housing market has never been this weak."
+    },
+    {
+      "name": "StripMallGuy",
+      "handle": "@realEstateTrent",
+      "views": 36768,
+      "url": "https://x.com/realEstateTrent/status/2135454717190750685",
+      "hook": "STAR (10k+), 36.8k (181 likes, 22 bookmarks): Financing with debt produces less absolute profit than an all-cash purchase of the same property."
     },
     {
       "name": "Grant Cardone",
@@ -1100,16 +1184,23 @@
       "hook": "STAR (10k+), flat at 35.9k: 'GET YOUR MONEY IN REAL ESTATE RIGHT NOW' + zoom CTA. 260 likes, 60 replies."
     },
     {
-      "name": "StripMallGuy",
-      "handle": "@realEstateTrent",
-      "views": 35501,
-      "url": "https://x.com/realEstateTrent/status/2135122448752230504",
-      "hook": "STAR (10k+), 29.9k (192 likes, 23 replies): Long-term legacy hold observation - many top US strip malls are owned by immigrant families who bought decades ago and never sell."
+      "name": "Nick Gerli",
+      "handle": "@nickgerli1",
+      "views": 34902,
+      "url": "https://x.com/nickgerli1/status/2134075916821148100",
+      "hook": "STAR (10k+), 25.9k: US demographic housing-demand thread: natural population increase (births minus deaths) down to 540k in 2026 (-71% from 2008); 232 likes, 68 bookmarks."
+    },
+    {
+      "name": "Lance Lambert",
+      "handle": "@NewsLambert",
+      "views": 34683,
+      "url": "https://x.com/NewsLambert/status/2135166305237864961",
+      "hook": "STAR (10k+), 26.5k (173 likes, 50 bookmarks): ResiClub top-50 metro YoY home prices - DOWN most in Seattle (-4.2%), Austin (-4.0%), Las Vegas (-3.0%); UP most in Chicago (+4.4%), Hartford (+4.3%), New York (+3.5%)."
     },
     {
       "name": "Moses Kagan",
       "handle": "@moseskagan",
-      "views": 34349,
+      "views": 34612,
       "url": "https://x.com/moseskagan/status/2135032666466754654",
       "hook": "STAR (10k+), 31.7k (416 likes, 44 replies): Landlord/rental-supply thesis arguing functional rental housing requires straightforward eviction for non-payment so investors, lenders, and developers build supply."
     },
@@ -1121,18 +1212,11 @@
       "hook": "STAR (10k+), flat at 34.3k: Economist thread on rate hikes and 'the mounting financial difficulties facing homeowners.' Homeowner-strain framing."
     },
     {
-      "name": "Nick Gerli",
-      "handle": "@nickgerli1",
-      "views": 34236,
-      "url": "https://x.com/nickgerli1/status/2134075916821148100",
-      "hook": "STAR (10k+), 25.9k: US demographic housing-demand thread: natural population increase (births minus deaths) down to 540k in 2026 (-71% from 2008); 232 likes, 68 bookmarks."
-    },
-    {
-      "name": "Lance Lambert",
-      "handle": "@NewsLambert",
-      "views": 34123,
-      "url": "https://x.com/NewsLambert/status/2135166305237864961",
-      "hook": "STAR (10k+), 26.5k (173 likes, 50 bookmarks): ResiClub top-50 metro YoY home prices - DOWN most in Seattle (-4.2%), Austin (-4.0%), Las Vegas (-3.0%); UP most in Chicago (+4.4%), Hartford (+4.3%), New York (+3.5%)."
+      "name": "Trent",
+      "handle": "@realEstateTrent",
+      "views": 33916,
+      "url": "https://x.com/realEstateTrent/status/2135552739157414383",
+      "hook": "STAR (10k+), 29.6k (40 likes, 5 bookmarks): Direct debate prompt on whether work-from-home went permanent mainstream or stayed a Covid-era shift."
     },
     {
       "name": "0.3 BTC",
@@ -1168,13 +1252,6 @@
       "views": 29759,
       "url": "https://x.com/business/status/2132683335428104204",
       "hook": "STAR (10k+), flat at 29.8k: 'China's home prices fell further in November, worsening a years-long real estate slump...'"
-    },
-    {
-      "name": "Trent",
-      "handle": "@realEstateTrent",
-      "views": 29623,
-      "url": "https://x.com/realEstateTrent/status/2135552739157414383",
-      "hook": "STAR (10k+), 29.6k (40 likes, 5 bookmarks): Direct debate prompt on whether work-from-home went permanent mainstream or stayed a Covid-era shift."
     },
     {
       "name": "wealthmoose",
@@ -1233,9 +1310,16 @@
       "hook": "STAR (10k+), flat at 25.1k: Lennar Q4 gross margin hits lowest level since 2009 as builder cuts net effective home prices. 114 likes, 42 bookmarks."
     },
     {
+      "name": "Grant Cardone",
+      "handle": "@GrantCardone",
+      "views": 24298,
+      "url": "https://x.com/GrantCardone/status/2135736879798796773",
+      "hook": "HIT (5k+), 10.0k (123 likes): Distressed buying criteria post citing 30%-40% below replacement cost, location discipline, and day-one cash flow."
+    },
+    {
       "name": "Lance Lambert",
       "handle": "@NewsLambert",
-      "views": 23357,
+      "views": 24175,
       "url": "https://x.com/NewsLambert/status/2134096101904957900",
       "hook": "STAR (10k+), 22.2k: KB Home CEO Robert McGibney at ResiDay 2026 on hidden 'impact fees' rising ~25% over the past 3 years in some markets. 102 likes, 15 bookmarks."
     },
@@ -1270,7 +1354,7 @@
     {
       "name": "Lance Lambert",
       "handle": "@NewsLambert",
-      "views": 19614,
+      "views": 20772,
       "url": "https://x.com/NewsLambert/status/2134379967014178998",
       "hook": "STAR (10k+), 15.3k: KB Home CEO warning new-home buyers chasing big rate buydowns above market value could end up underwater. 90 likes, 31 replies, 17 bookmarks."
     },
@@ -1317,6 +1401,13 @@
       "hook": "STAR (10k+), flat at 18.0k: 'When selling real estate, think like a Marwari investor... The market doesn't care how much we paid!' Seller-mindset numbered list; 98 likes, 49 bookmarks."
     },
     {
+      "name": "Makayla | Real Estate Investor",
+      "handle": "@REIMakayla",
+      "views": 17345,
+      "url": "https://x.com/REIMakayla/status/2135100440757023012",
+      "hook": "STAR (10k+), 15.1k (33 bookmarks vs. 27 likes): High-bookmark distressed-rehab teardown on stalled DIY/HGTV gut jobs - demo day is free, licensed trades to rebuild cost $40k+."
+    },
+    {
       "name": "Zillow",
       "handle": "@zillow",
       "views": 17277,
@@ -1324,16 +1415,9 @@
       "hook": "STAR (10k+), flat at 17.3k: Zillow's 2027 predictions. Top climber today as forecast posts pick up."
     },
     {
-      "name": "Makayla | Real Estate Investor",
-      "handle": "@REIMakayla",
-      "views": 17251,
-      "url": "https://x.com/REIMakayla/status/2135100440757023012",
-      "hook": "STAR (10k+), 15.1k (33 bookmarks vs. 27 likes): High-bookmark distressed-rehab teardown on stalled DIY/HGTV gut jobs - demo day is free, licensed trades to rebuild cost $40k+."
-    },
-    {
       "name": "REDevguy1",
       "handle": "@TheREDevGUY",
-      "views": 16865,
+      "views": 16982,
       "url": "https://x.com/TheREDevGUY/status/2133958269223723010",
       "hook": "HIT (5k+), flat at 9.6k: Operator scaling question: 'At what point should a real estate investor bring property management in house? 20 units? 50 units? 100 units?' 16 replies, 14 bookmarks."
     },
@@ -1366,18 +1450,25 @@
       "hook": "STAR (10k+), flat at 16.2k: Contrarian institutional-buying thesis ('buy below replacement cost, cash flow positive'). 142 likes."
     },
     {
+      "name": "Chris Powers",
+      "handle": "@fortworthchris",
+      "views": 16205,
+      "url": "https://x.com/fortworthchris/status/2135032292888498185",
+      "hook": "STAR (10k+), 14.9k (118 likes, 51 bookmarks): Retail real estate thesis on CVS and Walgreens shrinking to pharmacy-only footprints and splitting prime corner boxes among smaller tenants."
+    },
+    {
+      "name": "Chris Powers",
+      "handle": "@fortworthchris",
+      "views": 16071,
+      "url": "https://x.com/fortworthchris/status/2135722107388768739",
+      "hook": "HIT (5k+), 5.1k (50 likes, 42 bookmarks): High-bookmark multifamily operator interview with Knightvest Capital CEO David Moore (~70,000 Sun Belt apartments bought since 2008)."
+    },
+    {
       "name": "Paul A. Szypula 🇺🇸",
       "handle": "@Bubblebathgirl",
       "views": 15734,
       "url": "https://x.com/Bubblebathgirl/status/2130740761352441940",
       "hook": "STAR (10k+), flat at 15.7k: Fed rate post: 'The Fed just raised rates again... it's still the wrong move,' tied to 30-year mortgage rates. Rate-news reaction. 286 likes, 4 bookmarks."
-    },
-    {
-      "name": "Chris Powers",
-      "handle": "@fortworthchris",
-      "views": 15571,
-      "url": "https://x.com/fortworthchris/status/2135032292888498185",
-      "hook": "STAR (10k+), 14.9k (118 likes, 51 bookmarks): Retail real estate thesis on CVS and Walgreens shrinking to pharmacy-only footprints and splitting prime corner boxes among smaller tenants."
     },
     {
       "name": "Adut25_1",
@@ -1396,14 +1487,14 @@
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 15162,
+      "views": 15209,
       "url": "https://x.com/REIMakayla/status/2134724768167604720",
       "hook": "STAR (10k+), flat at 15.1k:1 bookmark-to-like ratio (106 BM vs 46 likes): Turning a 3% mortgage primary house into a rental to qualify for House #2."
     },
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 13699,
+      "views": 13727,
       "url": "https://x.com/REIMakayla/status/2134388552280764518",
       "hook": "STAR (10k+), 11.5k: New-construction model-home welcome iPad / embedded commission breakdown. High save magnet: 71 bookmarks vs 31 likes."
     },
@@ -1438,7 +1529,7 @@
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 12091,
+      "views": 12168,
       "url": "https://x.com/REIMakayla/status/2134752569629327710",
       "hook": "STAR (10k+), flat at 11.9k:1 bookmark-to-like ratio (163 BM vs 74 likes): Rental-income DTI offset angle for stacking properties on one W-2."
     },
@@ -1485,25 +1576,18 @@
       "hook": "STAR (10k+), flat at 10.4k: 'High mortgage rates to push house prices to 25-year low' (UK). One-line headline news-jack crossed 10k."
     },
     {
+      "name": "Vlad Grabarskyy",
+      "handle": "@VladGrabarskyy",
+      "views": 10288,
+      "url": "https://x.com/VladGrabarskyy/status/2134339548813365453",
+      "hook": "HIT (5k+), 8.3k: 2027 housing outlook interview with Melody Wright on falling home prices, rising foreclosures, and vacant properties. 119 likes, 27 bookmarks."
+    },
+    {
       "name": "Barrett Linburg",
       "handle": "@DallasAptGP",
       "views": 10227,
       "url": "https://x.com/DallasAptGP/status/2127817092389024184",
       "hook": "STAR (10k+), flat at 10.2k: @DallasAptGP 'Germany anti-flipping rule' hold-vs-flip explainer."
-    },
-    {
-      "name": "Vlad Grabarskyy",
-      "handle": "@VladGrabarskyy",
-      "views": 10226,
-      "url": "https://x.com/VladGrabarskyy/status/2134339548813365453",
-      "hook": "HIT (5k+), 8.3k: 2027 housing outlook interview with Melody Wright on falling home prices, rising foreclosures, and vacant properties. 119 likes, 27 bookmarks."
-    },
-    {
-      "name": "Grant Cardone",
-      "handle": "@GrantCardone",
-      "views": 9986,
-      "url": "https://x.com/GrantCardone/status/2135736879798796773",
-      "hook": "HIT (5k+), 10.0k (123 likes): Distressed buying criteria post citing 30%-40% below replacement cost, location discipline, and day-one cash flow."
     },
     {
       "name": "JamesB_65",
@@ -1520,18 +1604,18 @@
       "hook": "HIT (5k+), flat at 9.4k: 'Hey @grok, I'm 35 with $500 extra a month and a 5% mortgage. Pay it down or invest? Run the numbers to 65 for a Canadian and an American.' Same author as the Canada 'choose ONE' remix; specific person + run-the-numbers ask."
     },
     {
+      "name": "DeFi Midas",
+      "handle": "@DeFiMidas",
+      "views": 8472,
+      "url": "https://x.com/DeFiMidas/status/2134086309576618228",
+      "hook": "HIT (5k+), 8.0k: Inflation-adjusted US home prices chart (~13% above 2008 bubble peak) paired with 7%+ mortgage rates. 39 likes, 26 bookmarks."
+    },
+    {
       "name": "Matt | The Mini-Retirement Maximalist",
       "handle": "@TheMattViera",
       "views": 8392,
       "url": "https://x.com/TheMattViera/status/2124850211621044565",
       "hook": "HIT (5k+), flat at 8.4k: 'Hey @grok if you were in your early 30s, married, one child, $87k car loans, $15k credit cards, $306k on a 6% mortgage... map out the exact debt-to-wealth playbook.' Exact balances + 'map out the playbook' ask."
-    },
-    {
-      "name": "DeFi Midas",
-      "handle": "@DeFiMidas",
-      "views": 8204,
-      "url": "https://x.com/DeFiMidas/status/2134086309576618228",
-      "hook": "HIT (5k+), 8.0k: Inflation-adjusted US home prices chart (~13% above 2008 bubble peak) paired with 7%+ mortgage rates. 39 likes, 26 bookmarks."
     },
     {
       "name": "Joel Comm",
@@ -1564,7 +1648,7 @@
     {
       "name": "StockMom",
       "handle": "@stockmom",
-      "views": 7512,
+      "views": 7558,
       "url": "https://x.com/stockmom/status/2134330737524367448",
       "hook": "HIT (5k+), 6.8k: Macro breakdown on the U.S. housing recession and why today's cycle differs from prior rate-hike cycles. 100 likes, 23 replies."
     },
@@ -1583,18 +1667,18 @@
       "hook": "HIT (5k+), flat at 7.2k: John Redwood on surging UK rents and a rental shortage blamed on anti-landlord policy, at 7.0k; 418 likes."
     },
     {
+      "name": "Lance Lambert",
+      "handle": "@NewsLambert",
+      "views": 7226,
+      "url": "https://x.com/NewsLambert/status/2133986303666766122",
+      "hook": "HIT (5k+), 6.9k: Housing analysts lowering 10-year housing starts and completion baselines due to cyclical weakness. 76 likes, 15 bookmarks."
+    },
+    {
       "name": "Cole Ruud-Johnson",
       "handle": "@coleruudjohnson",
       "views": 7116,
       "url": "https://x.com/coleruudjohnson/status/2128245072181530926",
       "hook": "HIT (5k+), flat at 7.1k: 'The low hanging fruit when it comes to AI if you are in real estate' (AEO: answer engine optimization). Checklist post; 104 bookmarks vs 50 likes."
-    },
-    {
-      "name": "Lance Lambert",
-      "handle": "@NewsLambert",
-      "views": 7054,
-      "url": "https://x.com/NewsLambert/status/2133986303666766122",
-      "hook": "HIT (5k+), 6.9k: Housing analysts lowering 10-year housing starts and completion baselines due to cyclical weakness. 76 likes, 15 bookmarks."
     },
     {
       "name": "Joseph E. Barbuto | The Economic LongWave",
@@ -1613,21 +1697,21 @@
     {
       "name": "Makayla | Real Estate Investor",
       "handle": "@REIMakayla",
-      "views": 6364,
+      "views": 6532,
       "url": "https://x.com/REIMakayla/status/2134284935611797688",
       "hook": "HIT (5k+), 6.1k: 0% LLC financing / business-credit teardown for buying a rental. Save-heavy format: 80 bookmarks vs 47 likes."
     },
     {
       "name": "BossBlunts",
       "handle": "@BossBlunts1",
-      "views": 6212,
+      "views": 6378,
       "url": "https://x.com/BossBlunts1/status/2133992297540796596",
       "hook": "HIT (5k+), 6.1k: Former 2010s realtor comparing today's housing weakness vs. 2008 macro spillover risk. 114 likes, 7 replies."
     },
     {
       "name": "Lance Lambert",
       "handle": "@NewsLambert",
-      "views": 5950,
+      "views": 6152,
       "url": "https://x.com/NewsLambert/status/2134097215777886349",
       "hook": "HIT (5k+), 5.7k: KB Home CEO Rob McGibney on what keeps homebuilders up at night: strained affordability and finding the market-clearing price. 59 likes, 9 replies."
     },
@@ -1644,66 +1728,60 @@
       "views": 5352,
       "url": "https://x.com/RandallHouseRE/status/2133714283473076671",
       "hook": "HIT (5k+), flat at 5.4k: Seller-financing & negotiation progression post ('Never take the first question as a no... Keep offering'); 80 likes, 13 bookmarks."
-    },
-    {
-      "name": "Chris Powers",
-      "handle": "@fortworthchris",
-      "views": 5093,
-      "url": "https://x.com/fortworthchris/status/2135722107388768739",
-      "hook": "HIT (5k+), 5.1k (50 likes, 42 bookmarks): High-bookmark multifamily operator interview with Knightvest Capital CEO David Moore (~70,000 Sun Belt apartments bought since 2008)."
     }
   ],
   "outsiders": [],
   "patterns": [
-    "Sticky inflation and falling consumer confidence are driving today's macro-housing conversation: @KobeissiLetter broke out to 281.1k on US Nov PCE inflation hitting 3.8% (Core PCE 3.4%, https://x.com/KobeissiLetter/status/2135730539675996460) and 96.9k on Dec Consumer Confidence dropping 10.2 points to 92.2 (https://x.com/KobeissiLetter/status/2135739059972502003), while @KobeissiLetter's Nov existing home sales post (3.49M) climbed +14.3k to 287.0k (https://x.com/KobeissiLetter/status/2134747885094793331). Keywords: PCE inflation, 3.8%, consumer confidence, mortgage rates, existing home sales.",
-    "The US buyer-seller imbalance hit a fresh Redfin record: @unusual_whales broke out to 120.7k on sellers outnumbering buyers by 72.6% (~651,000 gap, buyers at a record low of ~897,000 vs. 1.55M sellers since 2013, https://x.com/unusual_whales/status/2135731399336595793), while yesterday's seller-gap post rose +6.8k to 241.1k (https://x.com/unusual_whales/status/2135011657331945524) and @CultFinance_ hit 36.9k on Peter Schiff's housing-crash warning (https://x.com/CultFinance_/status/2135298043960250424). Keywords: 72.6% more sellers than buyers, record low buyers, Redfin, housing crash, seller terms.",
-    "Alternative real estate and tax-depreciation plays are drawing heavy saves: @unusual_whales hit 195.0k (255 bookmarks) on WSJ reporting real estate investors buying carwashes to offset capital gains under restored 100% bonus depreciation with carwash property sales up 30%+ (https://x.com/unusual_whales/status/2135716299917389955), while @fortworthchris drew 42 bookmarks vs. 50 likes on Knightvest Capital's 70,000-unit Sun Belt multifamily cycle talk (https://x.com/fortworthchris/status/2135722107388768739). Keywords: bonus depreciation, carwash real estate, capital gains, multifamily, Sun Belt apartments.",
-    "Short-hold loss risk and East Coast cost pressure keep compounding: @unusual_whales hit 159.9k on Cotality data showing nearly 1 in 10 recent Australian buyers who sold last quarter took a loss after an 8%+ drop from peak (https://x.com/unusual_whales/status/2135419342955438249), while @realEstateTrent surged +51.4k to 948.1k on NYC $1M earners saving $0 (https://x.com/realEstateTrent/status/2134835595788611870) and @nickgerli1 climbed +15.8k to 63.1k on Florida's 80-year-low 0.33% population growth (https://x.com/nickgerli1/status/2135127594840322262). Keywords: bought at the peak, 1 in 10 loss, NYC cost of living, Florida population growth, replacement cost."
+    "US new home sales and builder inventory broke out as the lead housing story: @zerohedge hit 87.1k on Nov new home sales collapsing (https://x.com/zerohedge/status/2135755350229881322), @PeterSchiff hit 72.8k on sales falling 25.8% YoY to a 50-month low of 562K (https://x.com/PeterSchiff/status/2135849725723087316), and @nickgerli1 hit 48.2k (135 bookmarks) on US homebuilders holding 10.1 months of supply (https://x.com/nickgerli1/status/2135829459093655587). Keywords: new home sales, 562K, 25.8% YoY, 10.1 months supply, homebuilders.",
+    "Rate-reality and affordability debates are driving massive reach: @unusual_whales surged to 290.7k on Kevin O'Leary saying a $140K couple should expect a 1,500-sq-ft home with 7%-8% mortgages as normal (https://x.com/unusual_whales/status/2136093787591942597), while @zerohedge hit 138.2k on 3.4% YoY Core PCE (https://x.com/zerohedge/status/2135732618842845687) and 100.8k on Piper Sandler's path to sub-6% mortgage rates (https://x.com/zerohedge/status/2135478033289019793). Keywords: 7% to 8% mortgage rates, starter home, Core PCE 3.4%, sub-6% rates, affordability.",
+    "Seller-heavy supply and global peak-to-trough drops keep compounding: yesterday's @unusual_whales Redfin 72.6% seller-over-buyer gap post surged +131.0k to 251.7k (https://x.com/unusual_whales/status/2135731399336595793), @unusual_whales added 170.3k on Canadian home prices down ~30% real / 19% nominal from early-2022 peaks (https://x.com/unusual_whales/status/2135850685472145599), and @KobeissiLetter's Consumer Confidence post climbed +43.9k to 140.8k (https://x.com/KobeissiLetter/status/2135739059972502003). Keywords: 72.6% seller gap, Canadian home prices, 30% inflation-adjusted drop, consumer confidence.",
+    "Practical operator math and East Coast landlord policy are earning high bookmark ratios: @REIMakayla drew 679 bookmarks vs. 292 likes (69.9k views) on direct roof-replacement math ($3,400 shingles + $2,350 sub-crew vs. $19,400 retail quote, https://x.com/REIMakayla/status/2135850037175529833), @WallStreetApes hit 120.3k on NYC's basement-apartment legalization plan and small-landlord pushback (https://x.com/WallStreetApes/status/2135863982674313627), and @fortworthchris rose +11.0k to 16.1k on Sun Belt multifamily cycles (https://x.com/fortworthchris/status/2135722107388768739). Keywords: rehab costs, sub-crew, NYC landlords, basement apartments, multifamily."
   ],
   "no_hits": [
     {
       "handle": "@workwithbar",
-      "reason": "No new original on Dec 18-23 as of 11:02 AM ET. Latest original is Dec 17 at 9:00 AM ET ('Educational only; not legal, tax, or financial advice. The independent educational overview...'), 0 views. Below the 5,000 floor.",
+      "reason": "No new original on Dec 18-24 as of 11:02 AM ET. Latest original is Dec 17 at 9:00 AM ET ('Educational only; not legal, tax, or financial advice. The independent educational overview...'), 0 views. Below the 5,000 floor.",
       "max_views": 0
     },
     {
       "handle": "@Jabbar_Now",
-      "reason": "No new original since the Dec 1 Warren Buffett post (10 views). Below the 5,000 floor.",
+      "reason": "No new original since the Dec 1 at 7:23 PM ET Warren Buffett post (10 views). Below the 5,000 floor.",
       "max_views": 10
     }
   ],
-  "virals_narrative": "Watchlist (@workwithbar, @Jabbar_Now) had 0 new originals and 0 hits >= 5,000 views as of 11:02 AM ET on Dec 23. Across real estate X, four themes lead today: (1) macro rate pressure (@KobeissiLetter 281.1k on 3.8% Nov PCE inflation and 96.9k on Dec Consumer Confidence falling 10.2 points to 92.2), (2) record seller-buyer imbalance (@unusual_whales 120.7k on Redfin's 72.6% gap with ~897k buyers vs. 1.55M sellers), (3) bonus-depreciation real estate plays (@unusual_whales 195.0k on carwash sales up 30%+ per WSJ; @fortworthchris 5.1k with 42 bookmarks on Knightvest's Sun Belt multifamily view), and (4) short-hold loss risk and East Coast squeeze (@unusual_whales 159.9k on 1 in 10 recent Australian sellers taking a loss; @realEstateTrent up +51.4k to 948.1k on NYC $1M cost of living).",
-  "narrative_synthesis": "Three high-leverage angles for Bar today: (1) Redfin's 72.6% seller-over-buyer gap reinforcing disciplined all-in purchase-plus-repairs underwriting on wholesale and flip deals, (2) 3.8% PCE inflation and falling consumer confidence proving why deals must pencil on today's rates without a rate-cut rescue, and (3) short-hold loss data showing why margin of safety is built at acquisition, not at exit.",
+  "virals_narrative": "Watchlist (@workwithbar, @Jabbar_Now) had 0 new originals and 0 hits >= 5,000 views as of 11:02 AM ET on Dec 24. Across real estate X, four themes lead today: (1) Nov new home sales sinking 25.8% YoY to 562K with 10.1 months of builder supply (@zerohedge 87.1k, @PeterSchiff 72.8k, @nickgerli1 48.2k), (2) rate-reality affordability (@unusual_whales 290.7k on Kevin O'Leary's $140K / 1,500-sq-ft / 7%-8% rate take; @zerohedge 138.2k on 3.4% Core PCE), (3) compounding supply imbalance (@unusual_whales Redfin 72.6% seller-gap post up +131.0k to 251.7k; Canadian home prices down ~30% real at 170.3k), and (4) high-save operator rehab math (@REIMakayla 69.9k with 679 bookmarks on direct roof costs) plus East Coast landlord policy (@WallStreetApes 120.3k on NYC basement apartments).",
+  "narrative_synthesis": "Three high-leverage angles for Bar today: (1) 562K Nov new home sales (-25.8% YoY) and 10.1 months of builder supply reinforcing all-in purchase-plus-repairs underwriting on flips and wholesale deals, (2) Kevin O'Leary's 7%-8% mortgage-rate reality check showing why deals must clear on today's payment rather than waiting for 3% rates, and (3) line-item rehab cost transparency (materials + direct sub-labor vs. turnkey retail quotes) to protect acquisition margin.",
   "virals_window": "last ~48h",
   "virals_target": 20,
   "hits_count": 0,
   "outsiders_count": 0,
   "previous_day": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "hits_count": 0,
     "total_views": 0,
     "x_score": 0
   },
   "leaderboards": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "month_days_included": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "week": {
-      "label": "Rolling week · Dec 17–Dec 23",
+      "label": "Rolling week · Dec 18–Dec 24",
       "range": [
-        "2026-12-17",
-        "2026-12-23"
+        "2026-12-18",
+        "2026-12-24"
       ],
       "entries": []
     },
@@ -1711,7 +1789,7 @@
       "label": "December 2026 · from Dec 23",
       "range": [
         "2026-12-23",
-        "2026-12-23"
+        "2026-12-24"
       ],
       "entries": []
     }
@@ -1744,19 +1822,19 @@
   "you_rank": null,
   "drafts": [
     {
-      "draft_en": "Redfin data back to 2013 shows US sellers outnumber buyers by 72.6% (1.55M vs. ~897k).\n\nWhen listings sit, realistic pricing beats wishful comps. On flips and wholesale deals, underwrite purchase plus repairs, all in.\n\nAre sellers cutting prices in your zip code yet?",
-      "pattern": "Record buyer-seller gap and all-in underwriting angle riding @unusual_whales 120.7k Redfin post (https://x.com/unusual_whales/status/2135731399336595793). Keeps purchase-plus-repairs strictly on wholesale and flip deals, zero hype, one open question.",
-      "video_tip": "25s talking-head with a clean stat card on screen: '1.55M sellers vs. 897k buyers (72.6% gap - widest since 2013)'. Explain how sitting listings reward realistic pricing and all-in purchase-plus-repairs math on flips/wholesales, then ask the closing question to camera. Burned-in captions."
+      "draft_en": "Nov new home sales fell 25.8% YoY to 562K, leaving US builders with 10.1 months of supply.\n\nWhen new builds sit, resale comps soften fast. On flips and wholesale deals, underwrite purchase plus repairs, all in.\n\nAre builders cutting prices in your market?",
+      "pattern": "Builder inventory glut and all-in underwriting discipline riding @PeterSchiff 72.8k new home sales post (https://x.com/PeterSchiff/status/2135849725723087316), @zerohedge 87.1k post (https://x.com/zerohedge/status/2135755350229881322), and @nickgerli1 48.2k 10.1-months-supply post (https://x.com/nickgerli1/status/2135829459093655587). Keeps purchase-plus-repairs strictly on flips and wholesale deals.",
+      "video_tip": "25s talking-head with a clean stat card on screen: 'Nov New Home Sales: 562K (-25.8% YoY) | 10.1 Months Supply'. Explain why sitting builder inventory pressures resale comps and why flip and wholesale math has to be purchase plus repairs, all in. End on the closing question with burned-in captions."
     },
     {
-      "draft_en": "Nov PCE inflation hit 3.8% (Core PCE 3.4%), and Dec Consumer Confidence dropped 10.2 points to 92.2.\n\nStop underwriting deals on a rate-cut rescue. Make the numbers work on today's rates and today's rents.\n\nHow are you stress-testing new deals for 2027?",
-      "pattern": "Macro-to-operator underwriting discipline riding @KobeissiLetter 281.1k PCE inflation post (https://x.com/KobeissiLetter/status/2135730539675996460) and 96.9k Consumer Confidence post (https://x.com/KobeissiLetter/status/2135739059972502003). Direct, evidence-led, no rate predictions.",
-      "video_tip": "25s desk talking-head with two simple pop-up callouts: 'Nov PCE: 3.8%' and 'Consumer Confidence: -10.2 pts'. State plainly why operators cannot underwrite around hoped-for rate cuts, then ask viewers how they stress-test deals for 2027. Burned-in captions."
+      "draft_en": "Kevin O'Leary told a $140K household to expect a 1,500-sq-ft home, calling sub-4% mortgages an anomaly and 7% to 8% normal.\n\nWaiting for 3% rates is not a plan. Deals have to work at today's payment.\n\nWhat price point still moves fast in your zip code?",
+      "pattern": "Rate-reality underwriting angle riding @unusual_whales 290.7k Kevin O'Leary housing post (https://x.com/unusual_whales/status/2136093787591942597). Direct, evidence-led, no rate predictions, one open question.",
+      "video_tip": "25s desk talking-head with bold opening text: '$140K income = 1,500-sq-ft home at 7%-8% rates.' Break down why waiting on sub-4% rates stalls deal flow and why underwriting to today's buyer payment wins. Close with the zip-code question and burned-in captions."
     },
     {
-      "draft_en": "Cotality data shows nearly 1 in 10 recent Australian buyers who sold last quarter took a loss after an 8%+ drop from peak.\n\nThin margins get exposed fast when you sell early. You build safety at the buy.\n\nWhat is the tightest margin you will accept right now?",
-      "pattern": "Short-hold loss risk and acquisition discipline riding @unusual_whales 159.9k Cotality post (https://x.com/unusual_whales/status/2135419342955438249) alongside @GrantCardone 10.0k replacement-cost post (https://x.com/GrantCardone/status/2135736879798796773). Consultative tone, one open question.",
-      "video_tip": "25s talking-head with bold opening text: '1 in 10 recent buyers sold at a loss.' Contrast buying thin and hoping for appreciation against building margin of safety at acquisition, then ask the closing question. Burned-in captions."
+      "draft_en": "Retail quotes can blow up a flip budget before demo starts.\n\nMaterials and direct sub-labor often cost far less than a turnkey retail bid. Knowing real line-item costs protects margin on flips and wholesales.\n\nWhich rehab trade has the widest quote gap in your market?",
+      "pattern": "High-save rehab cost transparency angle riding @REIMakayla 69.9k (679 bookmarks, 2.3x likes) roof-cost breakdown post (https://x.com/REIMakayla/status/2135850037175529833). Practical operator voice, zero invented savings promises, one open question.",
+      "video_tip": "25s walkthrough or desk talking-head with a simple 2-column graphic: 'Turnkey Retail Bid vs. Direct Materials + Sub-Labor'. Explain why line-item estimating protects margin on flips and wholesale deals without promising fixed savings. End on the closing question with burned-in captions."
     }
   ]
 }
