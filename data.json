@@ -2,7 +2,7 @@
   "title": "Daily X narrative digest - 2026-12-29",
   "date": "2026-12-29",
   "timezone": "America/New_York",
-  "updated": "2026-12-29T11:09:48-05:00",
+  "updated": "2026-12-29T11:10:15-05:00",
   "brand_title": "Jabbar's X Virality Score",
   "brand_handle": "@Jabbar_Now",
   "hits": [],
@@ -2189,28 +2189,29 @@
     "x_score": 0
   },
   "leaderboards": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "tracking_start": "2026-10-26",
     "days_included": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "month_days_included": [
       "2026-12-23",
       "2026-12-24",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "week": {
-      "label": "Rolling week · Dec 22–Dec 28",
+      "label": "Rolling week · Dec 23–Dec 29",
       "range": [
-        "2026-12-22",
-        "2026-12-28"
+        "2026-12-23",
+        "2026-12-29"
       ],
       "entries": []
     },
@@ -2218,7 +2219,7 @@
       "label": "December 2026 · from Dec 23",
       "range": [
         "2026-12-23",
-        "2026-12-28"
+        "2026-12-29"
       ],
       "entries": []
     }
